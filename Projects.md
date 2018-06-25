@@ -4,6 +4,8 @@ They can be imported and exported using the COMBINE archive format [<sup>1</sup>
 Additionally, users can send projects to another user as a copy, or turn the project public. 
 
 ## <a name="creating"></a>Creating
+To create a project, just click on the "Create project" button at the bottom of the main SigNetSim page. 
+You will have to inform a name for the project, and to specify if the project has public or private access.  
 
 ## <a name="importing"></a>Importing
 
