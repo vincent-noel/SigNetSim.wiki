@@ -5,6 +5,20 @@ Welcome to the SigNetSim wiki!
   * Importing/Exporting
   * Sending to other users
 
+* Models
+  * Creating
+  * Importing/Exporting
+  * Downloading from Biomodels
+
+* Editing
+  * Overview
+  * Species
+  * Parameter
+  * Reactions
+  * Rules
+  * Submodels
+  * Settings
+
 * Simulation
   * Timeseries
   * Steady states
