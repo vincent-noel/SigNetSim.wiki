@@ -13,4 +13,7 @@ Additionally, users can send projects to another user as a copy, or turn the pro
 
 ## <a name="sending"></a>Public access
 
+
+
+***
 1. <a name="citation_1"></a>[Bergmann FT, Adams R, Moodie S, et al. COMBINE archive and OMEX format: one file to share all information to reproduce a modeling project. BMC Bioinformatics. 2014;15(1):369](https://dx.doi.org/10.1186%2Fs12859-014-0369-z)
