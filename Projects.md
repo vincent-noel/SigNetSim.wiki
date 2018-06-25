@@ -1,6 +1,7 @@
 SigNetSim's data are organized in projects. 
 Each project can contains various models, are associated simulations, optimizations and analyses. 
-They can be imported and exported using the COMBINE archive format[<sup>1</sup>](#citation_1).
+They can be imported and exported using the COMBINE archive format [<sup>1</sup>](#citation_1).
+Additionally, users can send projects to another user as a copy, or turn the project public. 
 
 ## <a name="creating"></a>Creating
 
