@@ -1,7 +1,7 @@
 Welcome to the SigNetSim wiki!
 
 * Projects
-  * Creating
+  * [Creating](Projects|creating)
   * Importing/Exporting
   * Sending to other users
 
