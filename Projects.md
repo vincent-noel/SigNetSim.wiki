@@ -1,6 +1,6 @@
 SigNetSim's data are organized in projects. 
 Each project can contains various models, are associated simulations, optimizations and analyses. 
-They can be imported and exported using the COMBINE archive format<sup>1</sup>.
+They can be imported and exported using the COMBINE archive format[<sup>1</sup>](#citation_1).
 
 ## <a name="creating"></a>Creating
 
@@ -12,4 +12,4 @@ They can be imported and exported using the COMBINE archive format<sup>1</sup>.
 
 ## <a name="sending"></a>Public access
 
-1. [Bergmann FT, Adams R, Moodie S, et al. COMBINE archive and OMEX format: one file to share all information to reproduce a modeling project. BMC Bioinformatics. 2014;15(1):369](https://dx.doi.org/10.1186%2Fs12859-014-0369-z)
+1. <a name="citation_1"></a>[Bergmann FT, Adams R, Moodie S, et al. COMBINE archive and OMEX format: one file to share all information to reproduce a modeling project. BMC Bioinformatics. 2014;15(1):369](https://dx.doi.org/10.1186%2Fs12859-014-0369-z)
