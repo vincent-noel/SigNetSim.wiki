@@ -19,3 +19,6 @@ Welcome to the SigNetSim wiki!
   * Equilibrium curve
 
 * Administration
+  * Users
+  * Computations
+  * Settings
