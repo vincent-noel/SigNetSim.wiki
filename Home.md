@@ -2,8 +2,10 @@ Welcome to the SigNetSim wiki!
 
 * Projects
   * [Creating](https://github.com/vincent-noel/SigNetSim/wiki/Projects#creating)
-  * Importing/Exporting
-  * Sending to other users
+  * [Importing](https://github.com/vincent-noel/SigNetSim/wiki/Projects#importing)
+  * [Exporting](https://github.com/vincent-noel/SigNetSim/wiki/Projects#exporting)
+  * [Sending to other users](https://github.com/vincent-noel/SigNetSim/wiki/Projects#sending)
+  * [Public access](https://github.com/vincent-noel/SigNetSim/wiki/Projects#public)
 
 * Models
   * Creating
