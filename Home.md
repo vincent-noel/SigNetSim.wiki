@@ -1,6 +1,6 @@
 Welcome to the SigNetSim wiki!
 
-* Projects
+* [Projects](https://github.com/vincent-noel/SigNetSim/wiki/Projects)
   * [Creating](https://github.com/vincent-noel/SigNetSim/wiki/Projects#creating)
   * [Importing](https://github.com/vincent-noel/SigNetSim/wiki/Projects#importing)
   * [Exporting](https://github.com/vincent-noel/SigNetSim/wiki/Projects#exporting)
