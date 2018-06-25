@@ -1,4 +1,3 @@
-# Projects
 ## <a name="creating"></a>Creating
 
 ## <a name="importing"></a>Importing
